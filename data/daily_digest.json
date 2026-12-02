@@ -1,46 +1,46 @@
 {
-  "date_label": "2026-12-01",
+  "date_label": "2026-12-02",
   "summary": "گزارش روزانه نبض بر اساس تیترهای منتشرشده در منابع خبری گردآوری شده است.",
   "highlights": [
     {
+      "text": "تحلیل PIMCO از بازار نفتکش‌ها؛ هزینه‌های حمل‌ونقل دریایی کاهش می‌یابد - یوتوتایمز",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tMFFwSHMtQk5JR3lOOWxwU1dkbEpfZkYtWGZVVDRpSzFrcWZkMkJ1dG1XZ28tQVA1WVBobDk1V3FVSlFUQk9OVUx3bDRNUTNHX3Q1LU5GVmxGZjNzU0ZDZmVVblZ6NWRxcVE?oc=5"
+    },
+    {
+      "text": "طلا زیر فشار دلار، نقره در مسیر صعود | نفت با شوک هرمز جهش کرد، وال‌استریت سبزپوش شد | احتمال افزایش نرخ بهره فدرال رزرو به ۹۰.۹ درصد رسید - شهر خبر",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YU2ctcWpncHdIWFU4V1dHNmNHN2dnak90VDFfd1FGTjFNZWtPX2h0RUJaeFlRQ2UwQjctUUplb09xZHVkX0NKY2tNODRxUlU5RjMtWm1BNjlCNHhmSVE?oc=5"
+    },
+    {
+      "text": "Mehdi Tartaar Blames Focus Lapse After Persepolis 1-1 Draw With Aluminium Arak: 5 outlets compared - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUEp1Vk1IcVpMel80UVBuN3AySDRHc3JuVDBLNXFJTWl3enk4OXllUnBjaEt0U29GNkNxRHVqMmVWcmxJaW5zaTFJQTdzZFVSTXdWNDhPaFJQQ1c0bGw1bTJKd2dpUjRBWXN6d2ExN1NVcGZGUGZXWnE2VFF5UDRRZG01a0xOS2ktNVFzd1lCenpSZ1RBYVExRHpTQ3pkaFljNy00WXY0WDFTRXFRdXMzLWt5RC1uVWhlN0NPRVExb2xxRk9zNnFscHJWbDFKM0ZpZ2dFT1RIbmdfWWY5dGc?oc=5"
+    },
+    {
+      "text": "روزهای حساس بازار طلا؛ دلار و نرخ بهره چه خوابی برای اونس دیده‌اند؟ - vista.ir",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQa25zdE1tN0tGSWhwS0RGdWUxc2pTekMtdjJkZ0pFUnV4WTNhUkk3Si02eXM0bE05QkxRVEs3WHRKWHdoQXhGN0xRSmRVRWQ2dHd2dklGWTFSMVRFLXdySExLSVRVak1GdnNNYlFjNi1jNnNkUWdObjNTZ2RQVGxPMklDLWpVaTRodmdLX3ZyalBINGZaS1ZyUmg5TndNcDNKelhycFBabUZfcWl1NDA1Qm45ZXRzdjJDXzlkdDUxYjR5YjhyOWJ5NUF0cVFBd0d4MEhEdW5mZDVUbTd3eU1SMWtnYnY1LUN0VFY0Sm1WM2RqWnV4Y1R3SmNYQ2lQRFdsWk53N1FYZDZZUDdGd1BWNm8zOVltOWJBa21fUmNKZkhYY2w2SmlHWjdkcWVQMnRSUUtxSGNWdVJyM0ZpTmNZdk9CWThyRnR4bWVOSnhUMlVZSHBYckl1emZ5bWtFVWhJV2dqSkowZzVrVjFJY3l1RFgzWXE5VmJQZ3VKMVkzaTQxbC1DdnV0cGhTd1FuV3FDOXQ3TW5qMUtiZjZfemtsLThBaUl3Yzg0RHlHbDQwTTk2RU1DOHZ2ZEtDUUZTRGd6eUdJS3I2SWx3NDdRd0MwTmM0XzltbnJNUEg1UllVUmhvNjBQbVd6RFUxTVRjVjZ6eXZHQ0VLbE5WZElmUS1iSQ?oc=5"
+    },
+    {
+      "text": "به‌روزرسانی بازار در دوم دسامبر: قیمت جهانی نفت تقریباً 5 درصد افزایش یافت، سهام بهبود یافتند، دلار آمریکا روند صعودی خود را ادامه می‌دهد | NewZMoney - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1g5N3FQanFmVEVqUmxKdFp4N3RYWWRaY2E5YS12d1JUY0lKVVZsZFhiTXhRY0dtdjJiLXJhblQxTVJ5Z0tadEhtLU5DNlhsd3lxTkRuX2xFMzlEeEFGNFo4ZW9MczZJNTh5alN1MjNUcmN1TFBqRnlnWTI2SU51V0V1NlBDNjNSd1NuSndLXzVvejlGTHoyYnZTNUstNzVIc1hJVnU1aUNWNEgtNXFRM0Qxb05YQVpPZ2xTYg?oc=5"
+    },
+    {
       "text": "بررسی مهم ترین تحولات اخیر در بازارها - بورس 24",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNklub3M0NlhPRFRVN0xVZTlWQ2tYVzBSYTN2b3pXX1I5NGZQYmpRMFJ2am14clpWRnEtS3RRY3doQTBfcmZ0Q0p6MnhWUkhaWGR1Qlk1eFVIeEo4dV85SndmNHY2VlpmNlZ5Wlo4SXRzUDVfSlNpSk5POTVaNnUzS3ZPQ0Q1X1B5RTVLdWpOSkVrTE8xQlV6Y2RnYUJkVzRsbGpuZmlaekdkaDdPZm41ak1hamR0NlozZXZlYlBxMXlLMm1FUVgxSWZDZkxSSHlkcmRoTzB4b00wTXBJQnFkWldyaVNCNlJ1RHgzZjJaR0xlY2tIZ0VSdktBSWQ4U01IdnhRc2hHY0x1ZmMzYmpTcE9LUHpGa2FFRFNrdk9FS1hBcngwZlBISF91bTl3OU8zMmdQbXd3RVgzNDczdWpTSnFUSDhSNHhNZG5BckNhS3Y?oc=5"
+    },
+    {
+      "text": "طلای توکنیزه‌شده؛ برآورد تقاضای تا ۷۰۰ میلیارد دلاری شورای جهانی طلا از کجا می‌آید؟ - یوتوتایمز",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BUEUwTDMzeS1OUEFTQmF3b1lUaFJKckRHNTBhdUh4RWkxV2FLNjFKMjBXQmxrQXlicjZVX2Zlby1BNlBRdnVXb3B3QTNJX0dHZXRTXzNWUTN1WnY1cDdJUS0tbklTaWVGYW5LWm02c082QVhTUkJMTlNRZUs?oc=5"
     },
     {
       "text": "Gohar says creation of new provinces 'serious constitutional matter' - The Express Tribune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2lLWjZGellGa0ZFdzlsU3VyTVAtekhVd0Y3d2RSd1FBZDlVQm1NZWVZeEhIUUp0VnRzbC16Sm1LQV9CV09vWGFTdEhQYmhMNHRrRVoxdnNPUERIOVB2WEwybmNleTd3OGJ2N3F2SkQxMUZtOGFkMWhLRVB1OEs3YVNIZTFtNWZuMWtvZXNRMDU4eHRVODQtbnRqRlNlQ0hJUHB0NUNB?oc=5"
     },
     {
-      "text": "طلا و نقره در انتظار داده‌های اشتغال آمریکا؛ افزایش نرخ نفت برنت تا آستانه ۹۲ دلار - خبرپو",
-      "url": "https://news.google.com/rss/articles/CBMivAhBVV95cUxPUVRESW11SGtxLWIxRU5Zdm5pS1VaT1pIZWRCak9QdGRnSVBwZ28wUGdyS1dDWjl3bFRzNnBLbTZTeVVJVHRfOWtnc2tMb09zVDFMWDRyaW9PNTJvVzhDTnlrYXRDazB3bWotV2VWYno3bUVkZEhBa2ZoNzBfaGpEb0ttSy1UbFVsRnlDU21SWjhkMnFoV1FSdWt0dlNUU255bTlBcEt3c2Q5bVBXMENXemJMZFBrX3hFTWhlbjkzTlJxdDY1bVZxWDN6Qm9ZcVQ4bW9kNlRrVnk1S0FUS2U4bElLUWsyclRRVHhyQTRQM3dMRExLeDZ6OGkxV0VNU1JkdjRQbTlqQ0JLaTQwY0ZmZE01ZFQybTVfZWZFNWVldGZwUmg0WWprNzdiX3Y0TTNjS2g2YW5xZGFkRGMzTkpfb1NKVHNiaE5DeXd1VGwyMTBENzlBX2xHeVpKYXZjS1ZOYmtfeV9jS2l3TUFBaXM4UjI4RENvTnY2eGtsOUM5RkpGZkxyazZ1T1lWMmtHd1hzNTQ0QWV6cnNiWGVMeDNIOXpIRk1rTGpCWF84SlFpVWdJZ1B0Sk9EUV95OVFzZFNGb0NJVWNDSHgyaDBvTkY0YUNxNk02aXhTSG1tQ2pzNEkxNW9yd3NmdDFOSkxaMnhaOVpvME1PalhLMG83UjhQQkx2bHhmOTlWc2tTcHE0RmlUZWlEang1MGJYRzVHQ3JveVBEclJBQ2c1bzBuMzIxdkJ5ZFhVTE80UkxSWkZmU2wzcU9ncFVzUHJ4b2RNeU1vUUxtYUJZdk42WF9xc2RvRTZmRjZWOFlKSll2M1h6R2tBS2xBUkdaUDE4V0VkeEV4VElZTEpnUVBkeXBsMEdyTUhKMWpmRG1NTkROZXBfVTcxZWp2ZmZxcFh6VzFzeUk0d3lQQk5JUWJVSm9TUTJfSGMybnpHZmlBSHhpS1hpZURRWFpfY09oaDdwWFVpWWJfSHc4Q3FOYnhxQ2c1bm5aN2pXZmt4WldQM0pxYWlzdUtqbzZwbnY5N2VuX01uM3BkQzViZHFOR0VCV1NZb1JVYnhWZDVkME1odWdyTW9yYmxuSjRZWUhjaE9HVXRHQ05wX0pmOTh6TG9welQzYmw3eWw5REtqR3loOWtOUU91SGFvQjZVN2VMcDJNNkdpdU44c3ZGUTR6Z0xyLXFSOEVsUnlmU1Z6YjF4b0dSVFgwYXFYREZ5WXF4SGpZRUFPTlBBTnJmS2pXdmFQbVlzazJCcC13d2F2X3JuZ0NZbDFTM0w1blA3WUM1Z2VJOUJDZFlpOHMtVG95ZXVLUnpiMDc3SVBIeURBVnFQZlFNbXRJTGVzVjRsc2JlRlhRaHQ5dlZTS1FPUElGY2szOGlCNFdvTG92bHNHeGRsbDlHamFJNUxRMV9MM3o4RHU4MlZLZVMwUVhNWk9aLWpJUHJu?oc=5"
+      "text": "Jason Wilcox Leaves Manchester United Director of Football Role After Poor Start: who 15 outlets blamed - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWDhmc09kMnlHZnpCall0cTkzTTVLMWZuYnFKMDBhb0xRX3IxT2MweTFrMkxpdmEtd0FBVHBOWEVMY0V3SDVkVXJlRkpCQ0U5aXZiQWx0el9XSmZlQ19IcjV2M2dfSFFQcV9NYkxfOE1WaEpmS28xS210dDZhVm9kY2hwcmgxY3hFb3R6OVFCak51UXBvQW1EQ0d4QnpwMXFsYUlpaXhYcndXYlpsSjd0Nm0xZG9Yb0pMUE5EUG5ENjM3M19qMTJDR1lzVFRMNDE0ZHdGanVQdXRpNTBROVkxRGx4cWd0MmdhUVE?oc=5"
     },
     {
-      "text": "نقش بانک مرکزی در کاهش دلار - vista.ir",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQb0NadXpSMUxmR3pIRW5oZzd2QWxPeHowd0twaVVua2tuak5HamlGS0VGQzh6OE1vQ1VLWklVaXdzcUg4NmlUMEl2ajloWXF1bWxSa2RsamVUT2MxWmo0SldiZnJvTE1yMmtyNjVBa0dlc2daRlBGZFlkOURmdUdaZWRiWk1WZ1hWdHIxYlcxQ2t1ZjZJb1BGOWVVdjBHMVJES19vVnR0MHRUYTlqcV81Ym1RQTlrWjBNTnlWdm1RajVseUZfUjB6bF9RQUkwcm9WT0pYamtJekhTOHNDWktXekl1cnZ6NWtpWlpjSC1sNlVPX2ctRDRqeU5JdVNkQQ?oc=5"
-    },
-    {
-      "text": "Lukas Ploner (FC Südtirol U19) - زندگی‌نامه، آمارها و اخبار - 365Scores",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWF9UVjFWUGFmaUphdmxDbno4QTV4RWREcFNnSnJyaHFDTFVGd2d6M1MzSVZrVW51QzZIWnNpY0RCWktWMWxQWDBoX3F5dzl6VDdTNDZKQm1ya2dRX1FJcHlZVHZ2MlZkczFhTE9fRWduZw?oc=5"
-    },
-    {
-      "text": "طلا و نفت در بازار جهانی؛ چرا انرژی توجه سرمایه‌گذاران را جلب کرده و آیا پول‌ها از طلا خارج می‌شوند؟ - نبض قیمت",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQZmFfS3NZU0FtcHNBV0NrVDNPdDJMdVhDRUFnQ1JMMEFETGFyNHRaSDlPWkl1QjF6SmVYczZDeTNXVkxqNG10Ym1CYTBqNkdWSkw4TUV2cFpjTUlWQ3ZJMlpQNDdJQWtCX2gyeF9ndS1DeGVxUVFaUThCazNqeC1LenFWVDJoaTdYNzdCMWJvbU93YXVFbEgwSWxsc0U4SGdlYUotaHhPa2xfUUJJVTVEZm5YT3BxcVpNWDd1ZGxRemZvbFluNHUxc3k2MG9WaU9RMS1TZkVpS2VITkpPa3hYbjhra2hLMEo0QU5rTDNyU0l1NWRpcUdxWGF2NE1NRDdWamwxcFUtaXFXbmNsdERlRnZ4U2xOSE40dTEyU3RZQkUxblNkVk5XYmxack45WVdPMV9NdWNjYXpMOGdQX1J3dWFncGRuaWs?oc=5"
-    },
-    {
-      "text": "پیش‌بینی بازارهای مالی در ۱۰ آذر/ دلار، طلا و بیت‌کوین در مسیر صعود یا سقوط؟ / زنگ هشدار برای سرمایه‌گذاران - vista.ir",
-      "url": "https://news.google.com/rss/articles/CBMi2wVBVV95cUxOX3FRXzZjSkhweG9ZS1ByQklOanZVVG85ZTUxTEJTalZmX192RzUzWTg4MV9TZHpMX0pyUHFRR1MzVlZXX3V2dDFpY1pselFncW4xbTNJRWR1TzdneUJCc3VidlFYRC03QVlac1VNYjRxWXViMExoWlZlM0FZR2FMMkNwMFFadXozVV82cFc5dk1Pb1JyaWs5cnJ2R1h2b0ZILTVVUjBkc3ZtMDhObnQyN2RlT2dZZmlxc1V1aHhmM3pabnozYXNIcHJXb1N1VDgyNFZNSzliZUZ1ampxTWx0dVd3eWZPY2lUazMtWEFwMFdiNzRCcEFiNW5nYTlybTN6cTBhTUc3RG8wMnd0ZXdkNlFVVERWQzJiUGVzZFlfOEFCRUREd1NCenZKcVJMWGRBcmZ3TUhzUUFvTEtBTHhFek5tb2JKSU9aYTYwaGkzSHdxN3htdVptVVFpZXIyQmljempEWjVlTGRHdGlNTVNQczRVb2tmc25TZnBDYktUZ1h2UXNjMVA2UGJEa1BRc2tsTkNGYW40ZHpPT3JCTG43a2NkeG12V0IzbV9uNFVVTE9qUzRyVGxDaXR6UWRCTllxUm9EOVE2NW8zbWVTSzNXRlpWWjV4aUdWYlY3UFcwaVNya2tQMzQ1bWFsbmlpa0wzNUVkZVJCeUhici1GZk1CVWVFZzlaVjFIbTNMdGVUX1pNSnVodEd5TTZxMzB0WS1HZk14TmVfYWF5RHBlamxuNy1fT1BhWU9ZY05kZXo4ejEtd1B3OTJINmZkUTJndkJta0FGaWMwWi1GNFRGazU5U1hwVjZpVUlraHMwT1U3Qk9pMFlha09CSDJlWnYxQk1nMnBLZXRrWkFwRV9wZkVibVo1SjhEUFpBbnJVWEtldlc2bHlJVVd3Zld3OGZQeml3X1NzdTk1LWkyemZ5UFZtMzBmMGZoODAxWEpDSkR3ZzEwNjdDVE82Mjl1cw?oc=5"
-    },
-    {
-      "text": "رشد خفیف بهای نفت در بازارهای جهانی زیر سایه تنش‌های تنگه هرمز - خبرپو",
-      "url": "https://news.google.com/rss/articles/CBMilwdBVV95cUxPZlRpMlEyUV9Ndmc4bFIxQll2T01Bb1NTRXZXcFJQVHc4MnNnUlVOWXRPN2hmalhXSEFQYTYyRV9FNXlYTEVIN2Y4VFNKV1JJdk41N01EXzlGTEp2VlIwVTJNenJXeHNVSFJ5LXc0ZHNib1hTZXhDRkhGakM0cno5R19PXzBfZ1RyUTNLT0FWV01pLU14R0RGMWJuNUVOai1JUm9hUWpIeEhIQ3hUNk5UT05BeHgyYnFDMzJoNUtteV9RUk93MWo4Q2Frc3U5bVh6bUJ3bkdNdFItMXhibE1QUXh1aTUtRnczUHRHYi1CV2tEY2pYNVlkWG14QWVMYkRCdTE1RGQyS0xPNXVlR0RZWVF6VDcxTnN4c1JmRFFIX1F1RW5uaUIxU2JpSVZ6aGRWOTRXdE1EOWE2RVZ3X1FZbVRzcExTcUlyektCYkJ5b3REdkloTi00OVM3RmpDM0M4cHNsSUtxUk91RmNRWWltN3lmd0NMNkp2YmdJRUhXNlJBMHo5WU5Xc2Vnbjg5LWVIM05COGdVR3huNXd5c3dnS21ZLV82Nk1MbWJrdnB2Z1NidGNxZzFzcnRtLWk4SVNGVWgyaEs3dVhpZnE2eldYa1lsM3pNVXNsa19mZGhMTVhTeFdDWWY2ZXRnVXhHckE3SEVVVkQyalZYdUZ4UXNzcUpHTzB5RkdiM0h1OEJmZEdiSE54XzNXX1RIU3FPb0UzNmZfQktrUjN3bEJRTzdSOWZBYWdWV1QyREhxblQ4b2RhVHVHVWlJT2xLb1dsUndORnJ5T3BtU3pMVjRfVWJlRnhwMGpVTHBYMGNiaHBFQ3NxcDJnRXFEODVGb3l0MW1FTW1qODNBSk91c3gwanVpWDlrVm1fRDJtNzA2VlVReUM2d1huUVdaMUFQM3N3bzFpR2RxMFlBNVN2YnR1Y0VndW1teVFFOVVYdmlfUVF4anZFTHJXa0pVZXhiLVM0Ri1LcHZIbEhDd3NZT2lVQzlHc3hNQl92YzZ3MHdsQnd3ejVzMlJSRWs1T0Z0LWdURkRYWjJ2N3ZhbV9oMGFlX3dwRWlOZmFJa2xZd1Q3SzNiY3RZVXlteldxX240YW9ZdzFJeXJzdldfR2FLYTRZUFdsQUowUjBiOUc0YzFrRnJjUDluOGxURGpjOE0zdTIxemEwQUZrYkpWQWJwaldETTFrRUpRU191SGczN0ozY1gxQ1FqVXJ3cWFj?oc=5"
-    },
-    {
-      "text": "بازگشت نوسان به بازار جهانی انرژی؛ تنگه هرمز قیمت نفت را بالا برد - vista.ir",
-      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPZmlvWlFwVTlxeHdtTXlpTVRWblo4SlZhLTkwblNXLWdpaGcwT3lKR0drV0haNGdrRGRFT1dVSTJ3M2w1OTZfNzJvcl95QUNWN3lQVngtQ3ctRGQwbmwwV0diejllUVN1WmlQbXYwTnlfOENheFZYMmN5UTFfSmczUEs4WGlJb1dJMms4SzhLYmlQNm1vbUJEN3lrT2szT0pwMkRYaW5yemt5a29nM0VPUm9qeTFORU9xMWViUVVQQks4a3daZjNxQm03dTZSSERzV1FZMmp5WWEweFRGUlRsTDRMZzlWZlZRc19jeXIteGlLZWZGQ2cwbW1kUWc4LUROdGNPV2pCaHN5djFpeFZET0RnYmZLdGlqSTJTdmlINEpudjZ3WldNLWxTLWplN0kwUl80Um9FX0laTzJqdnBpSi1jaFBRd283d0RwbTQ1N1hZSmtxbFpkUVFPNy1nX2F6aG8yZ19Fb3ZMVkY3M3UyRmh2eGhjSE1PVk11NXQtU3pvQUxMNDNYdkxlbmdoOFdrTmM2LVJEbm5jNTJCUE1qNXVaWXBPTUg2dVFSY2ZaaUVKZ0xTMnREOG5hczJwS0cyZUtIWmVEUmNxTE5CQ2ZjdFJ0VDdsd3E2N2RkbWRURTRvNEt0dE5uYUt1SVNjSFRHeEE0YTczbS0xU25CSC1V?oc=5"
-    },
-    {
-      "text": "پیش‌بینی قیمت طلا و نقره؛ اونس طلا در مسیر سقوط به ۳۵۰۰ دلار یا بازگشت به کانال ۳۷۰۰ دلار؟ - vista.ir",
-      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxQbDhFbEl0NnNTczBnSFZXb0RqdjRKTWpDelA2NV9MYWIzeWZvTVo5YjRsN2VOU2p0cXpNY3lINUktU0NMTkl1eHhXOHNQSDJ1cUhqbm53QlhtZ2VDNDVVcGJmdHRJTlJERWluMnZNZFJ1ZmU2OURFSWZnZWlwcS02enFybUVxSW1aNGJMbm1yU2s1bXdTY1hfSVVEcFN4OUdOZWd3MDlKQndtYU52dlFoZTJMWmlENE5pZTFnWC1kNy1zcGhCYnFsbm5qRUZCQUtCU1lMdmZtal85LWxzT3VFQ2t0bEVGMVR4WUVnWWJseHZ1eVEzMkpvaVkwbkRydV9kM3FHZ2dDY0dtWXlZVXNILWdGNGJpS21ILWFQRXZwb18zdW9vdXN3NlFJeEZSTm9JS3hHSnBNaTNHT0Ffd2R1SGMySWtsLU12a1VmaVotSXlwbS1PNXAtemxUUFJ4RTFZX1k2djRqSlhRcjlPUUhxS2lBMFkwelgzUWxGaklOSm5pUkhhbFJaNDJfN1EtaVhyRjZQdmJHZGtqQzdsSlo4blFfMmh4aDN6amJvMUZHb3p2MlVGalQxaUU4WHAxcG1YMUJCQWhuam1iLS1xX0R0TEtNLUo1djVWcUZNVkFpODR3YVVMVlQ5dlBPY0RTTU1EZ3Z2QndETy1MTmhoMHdjLVB0dFE5WFNUeUhSZGNDWDNuNk1EQ2R4aXhpdUN3bjV3cllaUER3Z2lWN0EtTHBuaDNha3JENUNoa0J1TGxCclpTdWV0VExkTUlJZGJ1dVNuNTAtVHI2dVRmQmNNUkRSazN5cmJyREVjRDk3WktMRHBqU0ZNZUhQOGpjc1E1aEs5YmVtOTRuMmVGQ0JqVWRRVg?oc=5"
+      "text": "آخرین اخبار - نمودار نفت - vista.ir",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVW5tSzdXOHBsQlNkNk1SOFhRMXBtS2NTbHcxWU00QWJ2eWpLaWc5ZElJYk5wbGNTV2ZFUkNOWnQ1NjR6MlJpMXZZRldtbEVVdVdTTGZqQi15Z2lhb3BTeXotbEo1RUhtR1k0cGp3WEp3b1EzYjJacFp6d09Va2x0SXVR?oc=5"
     }
   ]
 }
