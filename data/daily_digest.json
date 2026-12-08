@@ -3,8 +3,12 @@
   "summary": "گزارش روزانه نبض بر اساس تیترهای منتشرشده در منابع خبری گردآوری شده است.",
   "highlights": [
     {
-      "text": "چین در اوج اصلاح قیمت طلا، خریدهای سنگین خود را ادامه می‌دهد؛ صعود به رتبه سوم جهان - یوتوتایمز",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNc3pQYjE1LVRhb3Z2enBpbDRQTDVLSy0yYjM2YTRyQnhraWtLY2RPVEZ3RE5kSnZBUXl5V2JxRFNDS2IwX0NwNm05S3o1MDh6LXVJQ1hxWTJuVTdpUnFvb2tjRFpBdVY3UU5wbFlMcm9MM2RmRGQxZ3UwS0Z3eERieVZLTWdndkFHZUh0SlZyUWhIaEpnWmhoeUVCWFBVT05pWEY5VTl1dHZjSXR3T05XY2dac2lnNHA0T1RjdGJJaUlnWER2bVROTFoxcWFxQno3UXZNc0c1QzcxR3pGek50TUUwdWczT1dUWnNoX3V5T3hTREdIQldFVy1LZmpvR2oyb3RrTk5GbzN5LW9yZ00zWDE3ZEhqOExyU09RZGxnQ3NaUVdqY3dyNFdmcTRTbnI3bjMyaGV2cmNyc05xZzIyQUNROA?oc=5"
+      "text": "پیش‌بینی قیمت نفت برای ۲۰۲۷ کاهش یافت؛ عرضه جهانی از تقاضا پیشی می‌گیرد - یوتوتایمز",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPNkp0UDBZZUY5emZ6c1Z2MU1QbjVzZVJIY0s2UjgzUmg4ZVhSdDh6SGdRYXJ6WkZETHZpVWJKaVN3R0NKaGJmSC1kWFN2eGpWUkw1a1VxTHRmWW00S0RDVkE2Mzk0Z21uOF9fVHVCOFVoN0RIQ1NyVEpRd2VSZHZNaVpOSkhDZVZBNllsbDcyOUtWemdCcHpaZi0yN19wdHdhUl95YjJsdkF5amRzaDJzWkVwZWpPOU0xZ3ZmSF9ubWktRXNybWp4MEdZSWxpeDlleDJSSnlyNVYxZzdKTXkyVlBMMUFOLXVtY1JONl9BVGo2c3JmdUY1Q1dYZkp1NDR3N0JwTzBwdXFSVnBDbkdvam1ZUnZOdmU2bDRGaGpEY2g3MTFUV3pZcDBMWWNWRU5uLXc?oc=5"
+    },
+    {
+      "text": "اقتصاد آمریکا در آستانه پرتگاه؛ آیا تصمیم فدرال رزرو طلا را منفجر می‌کند؟ - یوتوتایمز",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByNE9lbXBWa1dhWF9SY2cxN0t6Sm1aZUhmT0hfNmtoT0ZNOS1abmRrZ1FCc0NwU08wV2dJaVUxN01FZ2NYSDZoaHFVclFRSVZEVERv?oc=5"
     },
     {
       "text": "نفت هم‌چنان زیر فشار عرضه؛ بازارها به تصمیم فدرال رزرو چشم دوخته‌اند - vista.ir",
@@ -37,10 +41,6 @@
     {
       "text": "Euronews Persian. . «ما باید واقعاً در هوش مصنوعی سرمایه‌گذاری کنیم تا واقعاً از مزایای آن بهره‌مند شویم»، رئیس گوگل در منطقه اروپا، خاورمیانه و آفریقا به برنامه The Big Question گفت و بر لزوم مقرراتی که صنعت فناوری را ترویج کند نه این‌که مانع آن شود، تأکید کرد. #TheBigQuestion - Facebook",
       "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxNaE1UQ3dDdGdHdmk0Z2RObEkxckNmUEFqcHNYenMyeGxHTkdCdmZYVEUzaXZGWmxhZ2dIU2l1bjVqUzVSb19Jcnk5ZFdqTlhaLTZvRmRNQ0c2eUNidUFsZlpmc19hV2k2Mno2QzJlY0RhLVRCREV3YmRXTFVOb3pDM2R1Ynh6dkNyWjlRSjFnbERMVDFDa2VsZGFtc0RoWkJLNEFzQjBLSjh2MVVpYjdpT2VadkhtaDdhUDVXUDVuWGIxQkxTdC1ZcnNFUm1KX3Q2VWo0UzYxQXplR0dTZmwxeHVlYmxZVFBhTUlwMEM5cjFHQ0ZDVkVrMmFQdVR3ZTVFY3VoT09obk9UbDg1TGExSlJZZ3dHX3FxbXZlQzU3Wmc5ek5FdjlRazIxQWVZQlFVc0tha2tLRUE2cUN2dVRnOURValVOOFZMaGZ6cERrUF9sRHlQWGM5UllUWkgtRm9LeFpFNkRTaXBfc3JuZjhfSjdxcWdoTzZ1QjlIbEtKZXRYOFltcE1ncWlLYk13WFBJVF9DVS0wUWp5SjV3UjJWU2llY2RYQkVlNURBd0ZmWGROMDNwQU52MDlHVXBfSFY2YmFoVFBycjJ2dE10bXREb2xoQXhONERxZ0FRUnpWSm5iMXZRZlRoV2NENmluQjhrTGNLVG51VWxsam9EX3V4M3B2WEhjMDNHN004V1BmYjZDdVhTbGdkUlB6Q0EybVFBa09lQnJpbFdDcG1YcVJGWVl0UzNmazNhU2x4T0lEdlhyYm9GWm9WeHJfTTQ?oc=5"
-    },
-    {
-      "text": "تحلیل تکنیکال جفت‌ارزها و کامودیتی‌ها: ترمز دلار کشیده شد؛ نفت در مسیر حرکات رنج - یوتوتایمز",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NFBUUHViUkNZUTY3VldFaDBERXlxRXlLdkJvNnZXek9SU0E3dkZMS0dRY1g2dnBTX0xPQVZfTExzcmtjWnZmWGNIYXB2VjVmdHljZ1o0bmR4aTF4Z1VwTmdBSjVlaC1ZVG5v?oc=5"
     }
   ]
 }
